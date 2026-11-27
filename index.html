@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My First Webpage</title>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1>Hello World!</h1>
+
+    <!-- First Paragraph -->
+    <p>This is my first HTML webpage.</p>
+
+    <!-- My Introduction -->
+    <h2>My Introduction</h2>
+
+    <p>My name is Tejaswi.</p>
+    <p>I am studying at Sai University.</p>
+    <p>I am a student of the School of Computing and Data Science.</p>
+
+    <!-- HTML Heading Tags -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <!-- HTML Paragraph Tags -->
+    <p>This is a paragraph.</p>
+    <p>This is another paragraph.</p>
+
+    <!-- Bold Text -->
+    <p>This is <b>bold</b> text.</p>
+
+    <!-- Italic Text -->
+    <p>This is <i>italic</i> text.</p>
+
+    <!-- Underline Text -->
+    <p>This is <u>underlined</u> text.</p>
+
+    <!-- Combined Formatting -->
+    <p>
+        <b><i><u>HTML is easy to learn!</u></i></b>
+    </p>
+
+    <!-- Subscript -->
+    <p>Water Formula: H<sub>2</sub>O</p>
+
+    <!-- Superscript -->
+    <p>Mathematics: x<sup>2</sup></p>
+    <p>Example: 10<sup>th</sup> Standard</p>
+
+
+    <!-- Ordered List -->
+    <h2>My Favorite Subjects</h2>
+
+    <ol>
+        <li>Web Technology</li>
+        <li>Data Structures</li>
+        <li>Database Management</li>
+    </ol>
+
+
+    <!-- Unordered List -->
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Listening to music</li>
+        <li>Watching movies</li>
+        <li>Reading</li>
+    </ul>
+
+
+    <!-- HTML Link -->
+    <h2>My University</h2>
+
+    <a href="https://www.saiuniversity.edu.in/" target="_blank">
+        Visit Sai University
+    </a>
+
+
+    <!-- HTML Image -->
+    <h2>My Favorite Image</h2>
+
+    <img src="https://picsum.photos/300/200"
+         alt="Sample image"
+         width="300"
+         height="200">
+
+
+    <!-- HTML Table -->
+    <h2>Student Marks</h2>
+
+    <table border="1">
+
+        <caption>Student Academic Details</caption>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Tejaswi</td>
+                <td>HTML</td>
+                <td>90</td>
+            </tr>
+
+            <tr>
+                <td>Priya</td>
+                <td>CSS</td>
+                <td>85</td>
+            </tr>
+
+            <tr>
+                <td>Rahul</td>
+                <td>JavaScript</td>
+                <td>88</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+
+    <!-- HTML Registration Form -->
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <!-- Skills -->
+        <label>Skills:</label>
+
+        <input type="checkbox" id="html" name="skills" value="HTML">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="skills" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="js" name="skills" value="JavaScript">
+        <label for="js">JavaScript</label>
+
+        <br><br>
+
+        <!-- City Dropdown -->
+        <label for="city">Select City:</label>
+
+        <select id="city" name="city">
+            <option value="">Choose City</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Tirupati">Tirupati</option>
+            <option value="Bangalore">Bangalore</option>
+        </select>
+
+        <br><br>
+
+        <!-- Feedback -->
+        <label for="feedback">Feedback:</label>
+
+        <textarea id="feedback" name="feedback"
+                  rows="4" cols="30"></textarea>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+
+    <!-- HTML Video -->
+    <h2>My Favorite Video</h2>
+
+    <video width="400" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+
+    <!-- HTML Audio -->
+    <h2>My Favorite Audio</h2>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+
+
+    <!-- HTML Semantic Tags -->
+    <h2>HTML Semantic Elements</h2>
+
+    <header>
+        <h2>My Website</h2>
+        <p>Welcome to my webpage</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        |
+        <a href="#about">About</a>
+        |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Home</h2>
+            <p>This is the home section.</p>
+        </section>
+
+        <article id="about">
+            <h2>About HTML</h2>
+            <p>HTML is used to create webpages.</p>
+        </article>
+
+        <aside>
+            <h3>Did You Know?</h3>
+            <p>HTML stands for HyperText Markup Language.</p>
+        </aside>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>You can contact us through email.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+
+
+    <!-- HTML5 Input Types -->
+    <h2>HTML5 Input Types</h2>
+
+    <form>
+
+        <!-- Number -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" min="1" max="100">
+
+        <br><br>
+
+        <!-- Time -->
+        <label for="time">Select Time:</label>
+        <input type="time" id="time">
+
+        <br><br>
+
+        <!-- Website URL -->
+        <label for="website">Website:</label>
+        <input type="url" id="website">
+
+        <br><br>
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter phone number">
+
+        <br><br>
+
+        <!-- Range -->
+        <label for="range">Select Range:</label>
+        <input type="range" id="range" min="0" max="100">
+
+        <br><br>
+
+        <!-- Color -->
+        <label for="color">Choose Color:</label>
+        <input type="color" id="color">
+
+        <br><br>
+
+        <!-- Required Field -->
+        <label for="username">Username:</label>
+        <input type="text" id="username" required>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+
+    <!-- HTML5 Canvas -->
+    <h2>HTML5 Canvas</h2>
+
+    <canvas id="myCanvas" width="400" height="250"
+            style="border: 1px solid black;">
+        Your browser does not support Canvas.
+    </canvas>
+
+    <script>
+        // Get the canvas element
+        const canvas = document.getElementById("myCanvas");
+
+        // Get the 2D drawing context
+        const ctx = canvas.getContext("2d");
+
+        // Draw a rectangle
+        ctx.fillStyle = "blue";
+        ctx.fillRect(50, 50, 100, 80);
+
+        // Draw a circle
+        ctx.beginPath();
+        ctx.arc(220, 90, 40, 0, 2 * Math.PI);
+        ctx.fillStyle = "red";
+        ctx.fill();
+
+        // Draw text
+        ctx.font = "20px Arial";
+        ctx.fillStyle = "green";
+        ctx.fillText("Hello Canvas!", 50, 200);
+    </script>
+
+
+    <!-- HTML5 Geolocation -->
+    <h2>HTML5 Geolocation</h2>
+
+    <button onclick="getLocation()">Get My Location</button>
+
+    <p id="location"></p>
+
+    <script>
+        function getLocation() {
+            const output = document.getElementById("location");
+
+            // Check whether Geolocation is supported
+            if (navigator.geolocation) {
+
+                navigator.geolocation.getCurrentPosition(
+                    function(position) {
+                        const latitude = position.coords.latitude;
+                        const longitude = position.coords.longitude;
+
+                        output.innerHTML =
+                            "Latitude: " + latitude +
+                            "<br>Longitude: " + longitude;
+                    },
+
+                    function(error) {
+                        output.textContent =
+                            "Unable to get your location. Please check location permission.";
+                    }
+                );
+
+            } else {
+                output.textContent =
+                    "Geolocation is not supported by this browser.";
+            }
+        }
+    </script>
+
+
+    <!-- HTML5 Web Storage -->
+    <h2>HTML5 Web Storage</h2>
+
+    <label for="usernameStorage">Enter Your Name:</label>
+    <input type="text" id="usernameStorage">
+
+    <button onclick="saveName()">Save Name</button>
+    <button onclick="showName()">Show Name</button>
+    <button onclick="clearName()">Clear Name</button>
+
+    <p id="storageOutput"></p>
+
+    <script>
+        function saveName() {
+            const name = document.getElementById("usernameStorage").value;
+
+            localStorage.setItem("username", name);
+
+            document.getElementById("storageOutput").textContent =
+                "Name saved successfully!";
+        }
+
+        function showName() {
+            const name = localStorage.getItem("username");
+
+            if (name) {
+                document.getElementById("storageOutput").textContent =
+                    "Saved Name: " + name;
+            } else {
+                document.getElementById("storageOutput").textContent =
+                    "No name found.";
+            }
+        }
+
+        function clearName() {
+            localStorage.removeItem("username");
+
+            document.getElementById("storageOutput").textContent =
+                "Name cleared!";
+        }
+    </script>
+
+
+    <!-- HTML5 Drag and Drop -->
+    <h2>HTML5 Drag and Drop</h2>
+
+    <!-- Draggable Box -->
+    <div id="dragItem"
+         draggable="true"
+         ondragstart="drag(event)"
+         style="width:150px; padding:20px; background-color:lightblue; cursor:move;">
+
+        Drag Me!
+
+    </div>
+
+    <br>
+
+    <!-- Drop Area -->
+    <div id="dropArea"
+         ondragover="allowDrop(event)"
+         ondrop="drop(event)"
+         style="width:250px; height:150px; border:2px dashed black; padding:20px;">
+
+        Drop Here
+
+    </div>
+
+    <script>
+        // Function to start dragging
+        function drag(event) {
+            event.dataTransfer.setData("text", event.target.id);
+        }
+
+        // Allow dropping inside the drop area
+        function allowDrop(event) {
+            event.preventDefault();
+        }
+
+        // Function to drop the dragged element
+        function drop(event) {
+            event.preventDefault();
+
+            const data = event.dataTransfer.getData("text");
+            const item = document.getElementById(data);
+
+            document.getElementById("dropArea").appendChild(item);
+        }
+    </script>
+
+
+</body>
+</html>
